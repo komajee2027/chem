@@ -1,0 +1,7 @@
+official_pdfs/
+secondary_pdfs/
+*.pdf
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
